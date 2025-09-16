@@ -1,0 +1,4 @@
+# 把仓库变成 GitHub Pages 个人主页，方便以后放在线 Demo
+theme: jekyll-theme-minimal
+title: "My Freshman Python Log"
+description: "记录我从课表 OCR 到 Kaggle 铜牌的全过程"
